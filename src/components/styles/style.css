@@ -19,8 +19,29 @@
   color: var(--accentColor);
 }
 
+/* Di layar tablet, laptop, dan komputer: biarkan posisi {children} tetap seperti semula */
+.landing-mobile-character {
+  display: contents;
+}
+
 /* Khusus layar HP (767px ke bawah): laptop, komputer, dan tablet tidak berubah */
 @media (max-width: 767px) {
+  #landingDiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .landing-mobile-character {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 300px;
+    position: relative;
+    z-index: 2;
+  }
+
   .character-container {
     position: relative;
     width: 100%;
