@@ -18,3 +18,22 @@
   transform: translateY(-100%);
   color: var(--accentColor);
 }
+
+/* Khusus layar HP (767px ke bawah): laptop, komputer, dan tablet tidak berubah */
+@media (max-width: 767px) {
+  .character-container {
+    position: relative;
+    width: 100%;
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .character-model {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    display: block;
+  }
+}
