@@ -30,7 +30,7 @@ const Landing = ({ children }: PropsWithChildren) => {
             </h2>
           </div>
         </div>
-        {children}
+        <div className="landing-mobile-character">{children}</div>
       </div>
     </>
   );
