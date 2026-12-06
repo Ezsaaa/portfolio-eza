@@ -150,7 +150,7 @@ export const config = {
     contact: {
         email: "rezaardinata166@gmail.com",
         github: "https://github.com/Ezsaa",
-        linkedin: "",
+        linkedin: "https://www.linkedin.com/in/reza-ardinata-7b160b454/",
         twitter: "",
         facebook: "",
         instagram: "https://www.instagram.com/ezsaaaaa/"
