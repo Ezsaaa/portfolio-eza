@@ -120,6 +120,12 @@ export function setCharTimeline(
     }
   } else {
     if (character) {
+      if (window.innerWidth <= 767) {
+        character.position.set(0, 0, 0);
+        character.scale.setScalar(0.85);
+        camera.position.set(0, 12.5, 34);
+        camera.updateProjectionMatrix();
+      }
       const tM2 = gsap.timeline({
         scrollTrigger: {
           trigger: ".what-box-in",
